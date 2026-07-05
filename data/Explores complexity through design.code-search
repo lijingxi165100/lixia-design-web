@@ -1,0 +1,9 @@
+# Query: Explores complexity through design
+# ContextLines: 1
+
+1 result - 1 file
+
+app/page.tsx:
+  10          <h1 className="max-w-4xl text-right text-5xl font-medium leading-[1.05] text-neutral-950 sm:text-5xl lg:text-6xl">
+  11:           Explores complexity through design—
+  12            <br />
